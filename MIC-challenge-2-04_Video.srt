@@ -1,0 +1,119 @@
+1
+00:00:00,350 --> 00:00:08,075
+Can we recover 52 hidden parameters of a 300 kV transmission electron microscope from its digital twin?
+
+2
+00:00:08,200 --> 00:00:12,750
+We perturb the column by sweeping lens excitation and changing beam tilt.
+
+3
+00:00:12,876 --> 00:00:18,303
+We record current ratios, beam centroids, Bragg radii and projected grating pitch.
+
+4
+00:00:18,429 --> 00:00:22,898
+Our relativistic ray tracer predicts each measurement at the same settings.
+
+5
+00:00:23,024 --> 00:00:27,835
+We scale each residual by its uncertainty and fit the parameters within bounds.
+
+6
+00:00:27,961 --> 00:00:33,706
+For short scans, a neural network samples possible columns. Their median starts the fit.
+
+7
+00:00:33,831 --> 00:00:38,473
+For full calibration, we plan tilts to reduce uncertainty across the column.
+
+8
+00:00:38,839 --> 00:00:42,925
+With the beam tilted, set the objective to 0.45.
+
+9
+00:00:43,050 --> 00:00:45,924
+Now increase excitation to 0.80.
+
+10
+00:00:46,050 --> 00:00:49,225
+Our fit predicts the shift to within a fraction of a pixel.
+
+11
+00:00:49,592 --> 00:00:52,365
+We track the gold {200} reflections.
+
+12
+00:00:52,491 --> 00:00:55,547
+Higher excitation increases the Bragg radius.
+
+13
+00:00:55,673 --> 00:00:57,975
+We extrapolate to zero separation.
+
+14
+00:00:58,100 --> 00:01:00,695
+We lose the spot radius and widen the beam.
+
+15
+00:01:00,821 --> 00:01:05,172
+The grating resolves at 937×.
+
+16
+00:01:05,539 --> 00:01:08,768
+Reversing the condenser ramp reveals hysteresis.
+
+17
+00:01:08,894 --> 00:01:11,315
+The current ratio cancels common gain.
+
+18
+00:01:11,440 --> 00:01:13,741
+All signals enter one bounded fit.
+
+19
+00:01:14,107 --> 00:01:18,169
+We test the model by widening four lens fields by 5%.
+
+20
+00:01:18,294 --> 00:01:22,807
+Without refitting, median error jumps from under one pixel to 24.
+
+21
+00:01:23,173 --> 00:01:25,875
+Full calibration uses adaptive physics.
+
+22
+00:01:26,000 --> 00:01:29,856
+Three missing submissions prompted wider uncertainty estimates.
+
+23
+00:01:29,982 --> 00:01:34,059
+On the same twelve columns, the score rose to 0.93.
+
+24
+00:01:34,425 --> 00:01:38,037
+We used the same 32 frames and eight starts per method.
+
+25
+00:01:38,163 --> 00:01:41,661
+With physics alone, eleven scores fell below 0.70.
+
+26
+00:01:41,787 --> 00:01:43,902
+With neural starts, only one did.
+
+27
+00:01:44,268 --> 00:01:47,009
+The twin assumes exact current and pixel pitch.
+
+28
+00:01:47,135 --> 00:01:51,528
+On hardware, fit camera geometry and test noisy current ratios.
+
+29
+00:01:51,654 --> 00:01:54,539
+We shifted the second projector by 2 mm.
+
+30
+00:01:54,665 --> 00:01:59,604
+Level one scored 0.984. Hardware validation comes next.

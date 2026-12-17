@@ -1,0 +1,6 @@
+MLM3_Challenges - EM digital-twin challenges for the ML in Microscopy Hackathon 3
+Copyright 2026 Christoph T. Koch; written with the support of Claude, Anthropic's AI model.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Previously released under the BSD 3-Clause licence.
+
+The challenges run on EDMORE (https://github.com/ben-mengz/EDMORE), including emtwin, also under Apache-2.0.

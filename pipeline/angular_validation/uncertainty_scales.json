@@ -1,0 +1,13 @@
+{
+  "L2": {
+    "global": 1.0,
+    "lens.half_width_mm": 1.25,
+    "lens.gain": 2.0
+  },
+  "L3": {
+    "global": 1.0,
+    "lens.half_width_mm": 0.732021948455599,
+    "lens.gain": 0.787248190603071,
+    "lens.hysteresis": 0.7878559056341152
+  }
+}

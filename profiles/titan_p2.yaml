@@ -1,0 +1,3 @@
+extends: titan_3217.yaml
+name: titan_p2
+design_file: profiles/titan_p2_tem.yaml

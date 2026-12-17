@@ -1,0 +1,72 @@
+{
+  "level": "L3",
+  "seed": 805,
+  "detector": "BM-Ceta",
+  "coordinates": "Detector plane in metres, origin at image centre, +x right and +y up",
+  "display": "Full frame, log(1 + counts) scaled to each maximum",
+  "frames": [
+    {
+      "index": 60,
+      "file": "det60.png",
+      "archive_sha256": "c21f1374e86234e1ed05953b017df9ea33557e6eb3d36b6b879fa2ce09cc6548",
+      "png_sha256": "402615d21074a4c622c3e54ffa4676ca94fc0a8c19666d1da56aee5d74fd3e6b",
+      "pixels": 1024,
+      "pixel_size_m": 5.6e-05,
+      "approach": [
+        0.43,
+        0.45
+      ],
+      "set_lens": [
+        "objective_lens",
+        0.45
+      ],
+      "set_deflector": [
+        "beam_deflector_upper",
+        0.5,
+        0.0
+      ],
+      "set_specimen": false,
+      "acquire": {
+        "exposure_s": 0.0001,
+        "binning": 4
+      },
+      "beam_current_A": 9.965357682450852e-10,
+      "centroid_xy_m": [
+        0.0030415423756581295,
+        -0.0028151938040276393
+      ]
+    },
+    {
+      "index": 61,
+      "file": "det61.png",
+      "archive_sha256": "bb942ff8e0474915e482e924f1782ac48b1d7df18683400a9c84ceb93e4a2920",
+      "png_sha256": "afa878f728eb73b078bbe334c7d7bde479877fe547ad865ddb938a2c0208e2b9",
+      "pixels": 1024,
+      "pixel_size_m": 5.6e-05,
+      "approach": [
+        0.78,
+        0.8
+      ],
+      "set_lens": [
+        "objective_lens",
+        0.8
+      ],
+      "set_deflector": [
+        "beam_deflector_upper",
+        0.5,
+        0.0
+      ],
+      "set_specimen": false,
+      "acquire": {
+        "exposure_s": 0.0001,
+        "binning": 4
+      },
+      "beam_current_A": 9.965357682450852e-10,
+      "centroid_xy_m": [
+        0.0015015662043159534,
+        0.0028617170130135804
+      ]
+    }
+  ],
+  "centroid_shift_m": 0.005882078121968571
+}

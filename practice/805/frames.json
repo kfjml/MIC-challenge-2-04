@@ -1,0 +1,820 @@
+[
+  {
+    "frame_id": "frame_000020",
+    "setting": {
+      "lens": {
+        "c1_lens": 0.0,
+        "c2_lens": 0.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          4.5,
+          0.0
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 1.8117925338843662e-08,
+      "electrons": 11308319.541279532,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000021",
+    "setting": {
+      "lens": {
+        "c1_lens": 0.0,
+        "c2_lens": 0.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          0.0,
+          4.5
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 1.8117922788683897e-08,
+      "electrons": 11308317.949594999,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000022",
+    "setting": {
+      "lens": {
+        "c1_lens": 0.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          4.5,
+          0.0
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 2.2101486555454792e-08,
+      "electrons": 13794662.889494363,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000023",
+    "setting": {
+      "lens": {
+        "c1_lens": 0.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          0.0,
+          4.5
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 2.2101493959598192e-08,
+      "electrons": 13794667.510797186,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000024",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 0.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          2.5,
+          0.0
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 8.340484695717504e-10,
+      "electrons": 520572.1091372192,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000025",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 0.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          0.0,
+          2.5
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 8.340489672028591e-10,
+      "electrons": 520572.41973412724,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000026",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          2.5,
+          0.0
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.982483671920667e-10,
+      "electrons": 623057.6242394925,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000027",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          0.0,
+          2.5
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.982483006288482e-10,
+      "electrons": 623057.5826939992,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000028",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.5,
+        "c2_lens": 0.5,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          1.8,
+          0.0
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 3.937805857187734e-10,
+      "electrons": 245778.50991101988,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000029",
+    "setting": {
+      "lens": {
+        "c1_lens": 0.5,
+        "c2_lens": 0.5,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {
+        "gun_deflector": [
+          0.0,
+          3.5
+        ]
+      },
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 2.704290299897583e-08,
+      "electrons": 16878852.446786985,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000030",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.3,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.97568934781095e-10,
+      "electrons": 622633.5558836362,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000031",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.65,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.987808987443084e-10,
+      "electrons": 623390.0042910677,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000032",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 1.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 1e-09,
+      "electrons": 624150.9074460764,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000033",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 1.35,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 1.001226266467186e-09,
+      "electrons": 624916.2827743412,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000034",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.3,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000035",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.65,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000036",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 1.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000037",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 1.35,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000038",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.3,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000039",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.65,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000040",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 1.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000041",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 1.35,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000042",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.3,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000043",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.65,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000044",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 1.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000045",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 1.35,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000046",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.3,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000047",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.65,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000048",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 1.0,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000049",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 1.35,
+        "projector_lens_1": 0.0,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000050",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.3,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  },
+  {
+    "frame_id": "frame_000051",
+    "setting": {
+      "lens": {
+        "c1_lens": 1.0,
+        "c2_lens": 1.0,
+        "c3_lens": 0.0,
+        "mini_condenser": 0.0,
+        "objective_lens": 0.0,
+        "diffraction_lens": 0.0,
+        "intermediate_lens": 0.0,
+        "projector_lens_1": 0.65,
+        "projector_lens_2": 0.0
+      },
+      "deflector": {},
+      "down": []
+    },
+    "metadata": {
+      "beam_current_A": 9.965357682450852e-10,
+      "electrons": 621988.7040526427,
+      "pixel_size_m": 5.6e-05,
+      "exposure_s": 0.0001
+    }
+  }
+]

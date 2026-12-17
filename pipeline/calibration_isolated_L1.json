@@ -1,0 +1,47 @@
+{
+  "level": "L1",
+  "train_seeds": [
+    41,
+    53,
+    61,
+    71
+  ],
+  "scales": {
+    "lens.z_mm": 1.0,
+    "lens.half_width_mm": 2.8095509987734513,
+    "lens.gain": 5.65909574197587,
+    "deflector.z_mm": 1.07415808772699,
+    "deflector.gain_mT_per_unit": 1.0,
+    "deflector.rotation_deg": 1.0,
+    "global": 2.813902106004773
+  },
+  "test": [
+    {
+      "seed": 83,
+      "raw": 0.8018263183616576,
+      "parameters": 18,
+      "covered_raw": 10,
+      "covered_family": 18,
+      "global_only": 0.8047825099648702,
+      "family": 0.8345691564353248
+    },
+    {
+      "seed": 89,
+      "raw": 0.8391572990736572,
+      "parameters": 18,
+      "covered_raw": 11,
+      "covered_family": 18,
+      "global_only": 0.8332479227908065,
+      "family": 0.8662419109888717
+    },
+    {
+      "seed": 97,
+      "raw": 0.8370763050198883,
+      "parameters": 18,
+      "covered_raw": 10,
+      "covered_family": 18,
+      "global_only": 0.8359280844355932,
+      "family": 0.8691823854964325
+    }
+  ]
+}

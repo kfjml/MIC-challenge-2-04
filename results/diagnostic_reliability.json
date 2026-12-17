@@ -1,0 +1,582 @@
+{
+  "half_staged": {
+    "frames": 32,
+    "method": "hybrid1",
+    "base_frames": 64,
+    "base": "causal",
+    "tolerance": 0.0,
+    "mean": 0.10638590005008278,
+    "ci95": [
+      0.032567642349051316,
+      0.19115262583045223
+    ],
+    "median": -0.010617122783150912,
+    "higher": {
+      "n": 11,
+      "seeds": [
+        801,
+        802,
+        803,
+        805,
+        806,
+        810,
+        815,
+        816,
+        817,
+        820,
+        823
+      ],
+      "mean": 0.3109181518441608,
+      "median": 0.307118471460437,
+      "physics_at_limit": 3,
+      "hybrid_at_limit": 4,
+      "physics_nonstationary": 4,
+      "hybrid_nonstationary": 2
+    },
+    "similar": {
+      "n": 0
+    },
+    "lower": {
+      "n": 17,
+      "seeds": [
+        804,
+        807,
+        808,
+        809,
+        811,
+        812,
+        813,
+        814,
+        818,
+        819,
+        821,
+        822,
+        824,
+        825,
+        826,
+        827,
+        828
+      ],
+      "mean": -0.025958498169614774,
+      "median": -0.02445702626997992,
+      "physics_at_limit": 1,
+      "hybrid_at_limit": 6,
+      "physics_nonstationary": 1,
+      "hybrid_nonstationary": 5
+    }
+  },
+  "half_eight": {
+    "frames": 32,
+    "method": "hybrid8",
+    "base_frames": 64,
+    "base": "random8",
+    "tolerance": 0.0,
+    "mean": 0.11246164611289788,
+    "ci95": [
+      0.030237699352874296,
+      0.20147751877948084
+    ],
+    "median": -0.00914171688061266,
+    "higher": {
+      "n": 12,
+      "seeds": [
+        803,
+        804,
+        806,
+        807,
+        810,
+        816,
+        817,
+        820,
+        823,
+        826,
+        827,
+        828
+      ],
+      "mean": 0.32612459022816126,
+      "median": 0.36791330508775727,
+      "physics_at_limit": 10,
+      "hybrid_at_limit": 5,
+      "physics_nonstationary": 7,
+      "hybrid_nonstationary": 1
+    },
+    "similar": {
+      "n": 0
+    },
+    "lower": {
+      "n": 16,
+      "seeds": [
+        801,
+        802,
+        805,
+        808,
+        809,
+        811,
+        812,
+        813,
+        814,
+        815,
+        818,
+        819,
+        821,
+        822,
+        824,
+        825
+      ],
+      "mean": -0.047785561973549676,
+      "median": -0.026262416932961774,
+      "physics_at_limit": 8,
+      "hybrid_at_limit": 8,
+      "physics_nonstationary": 1,
+      "hybrid_nonstationary": 3
+    }
+  },
+  "same_eight": [
+    {
+      "frames": 32,
+      "method": "hybrid8",
+      "base_frames": 32,
+      "base": "random8",
+      "tolerance": 0.0001,
+      "mean": 0.13903057122877843,
+      "ci95": [
+        0.06106209696442983,
+        0.2192087897613636
+      ],
+      "median": 1.298538036420549e-05,
+      "higher": {
+        "n": 13,
+        "seeds": [
+          801,
+          804,
+          807,
+          808,
+          810,
+          816,
+          817,
+          818,
+          820,
+          823,
+          826,
+          827,
+          828
+        ],
+        "mean": 0.32511853690880055,
+        "median": 0.3994602525762774,
+        "physics_at_limit": 12,
+        "hybrid_at_limit": 6,
+        "physics_nonstationary": 10,
+        "hybrid_nonstationary": 2
+      },
+      "similar": {
+        "n": 12,
+        "seeds": [
+          803,
+          805,
+          806,
+          811,
+          812,
+          814,
+          815,
+          819,
+          821,
+          822,
+          824,
+          825
+        ],
+        "mean": -3.3724976966261386e-06,
+        "median": -2.723934466875022e-09,
+        "physics_at_limit": 1,
+        "hybrid_at_limit": 4,
+        "physics_nonstationary": 1,
+        "hybrid_nonstationary": 1
+      },
+      "lower": {
+        "n": 3,
+        "seeds": [
+          802,
+          809,
+          813
+        ],
+        "mean": -0.11121483847875051,
+        "median": -0.022862987734273976,
+        "physics_at_limit": 1,
+        "hybrid_at_limit": 3,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 1
+      }
+    },
+    {
+      "frames": 40,
+      "method": "hybrid8",
+      "base_frames": 40,
+      "base": "random8",
+      "tolerance": 0.0001,
+      "mean": 0.12366561306596233,
+      "ci95": [
+        0.04994389677274041,
+        0.20195978751912888
+      ],
+      "median": 2.5869753450535882e-08,
+      "higher": {
+        "n": 10,
+        "seeds": [
+          807,
+          808,
+          810,
+          816,
+          817,
+          820,
+          823,
+          826,
+          827,
+          828
+        ],
+        "mean": 0.37895737970943477,
+        "median": 0.4106580126085525,
+        "physics_at_limit": 7,
+        "hybrid_at_limit": 4,
+        "physics_nonstationary": 6,
+        "hybrid_nonstationary": 2
+      },
+      "similar": {
+        "n": 15,
+        "seeds": [
+          801,
+          803,
+          804,
+          805,
+          806,
+          809,
+          811,
+          814,
+          815,
+          818,
+          819,
+          821,
+          822,
+          824,
+          825
+        ],
+        "mean": -4.1678648564265805e-07,
+        "median": -2.146957722715115e-09,
+        "physics_at_limit": 4,
+        "hybrid_at_limit": 3,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 0
+      },
+      "lower": {
+        "n": 3,
+        "seeds": [
+          802,
+          812,
+          813
+        ],
+        "mean": -0.10897679315003934,
+        "median": -0.00888566350095843,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 3,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 2
+      }
+    },
+    {
+      "frames": 64,
+      "method": "hybrid8",
+      "base_frames": 64,
+      "base": "random8",
+      "tolerance": 0.0001,
+      "mean": 0.13240882871672754,
+      "ci95": [
+        0.05114804312253574,
+        0.22081638968363387
+      ],
+      "median": -8.562722197957839e-10,
+      "higher": {
+        "n": 9,
+        "seeds": [
+          804,
+          807,
+          810,
+          816,
+          820,
+          823,
+          826,
+          827,
+          828
+        ],
+        "mean": 0.4430539960713662,
+        "median": 0.4701494631188879,
+        "physics_at_limit": 9,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 7,
+        "hybrid_nonstationary": 0
+      },
+      "similar": {
+        "n": 16,
+        "seeds": [
+          801,
+          803,
+          805,
+          806,
+          808,
+          809,
+          811,
+          812,
+          813,
+          814,
+          815,
+          817,
+          819,
+          822,
+          824,
+          825
+        ],
+        "mean": 8.88660584622003e-06,
+        "median": -3.1989412341282275e-08,
+        "physics_at_limit": 7,
+        "hybrid_at_limit": 5,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 0
+      },
+      "lower": {
+        "n": 3,
+        "seeds": [
+          802,
+          818,
+          821
+        ],
+        "mean": -0.09339364875582128,
+        "median": -0.0004437171009568086,
+        "physics_at_limit": 2,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 1,
+        "hybrid_nonstationary": 0
+      }
+    }
+  ],
+  "same_single": [
+    {
+      "frames": 32,
+      "method": "hybrid1",
+      "base_frames": 32,
+      "base": "causal",
+      "tolerance": 0.0001,
+      "mean": 0.15125551958438269,
+      "ci95": [
+        0.07056058591717586,
+        0.24113263008264732
+      ],
+      "median": 9.613662643737086e-10,
+      "higher": {
+        "n": 10,
+        "seeds": [
+          801,
+          802,
+          803,
+          805,
+          810,
+          815,
+          816,
+          820,
+          821,
+          823
+        ],
+        "mean": 0.43502385332480314,
+        "median": 0.48923740800566967,
+        "physics_at_limit": 5,
+        "hybrid_at_limit": 5,
+        "physics_nonstationary": 5,
+        "hybrid_nonstationary": 2
+      },
+      "similar": {
+        "n": 13,
+        "seeds": [
+          804,
+          806,
+          807,
+          811,
+          812,
+          814,
+          819,
+          822,
+          824,
+          825,
+          826,
+          827,
+          828
+        ],
+        "mean": 4.2983723170541254e-08,
+        "median": -6.768056115546983e-09,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 1,
+        "hybrid_nonstationary": 1
+      },
+      "lower": {
+        "n": 5,
+        "seeds": [
+          808,
+          809,
+          813,
+          817,
+          818
+        ],
+        "mean": -0.023016908734743647,
+        "median": -0.027628354246152842,
+        "physics_at_limit": 3,
+        "hybrid_at_limit": 4,
+        "physics_nonstationary": 1,
+        "hybrid_nonstationary": 4
+      }
+    },
+    {
+      "frames": 40,
+      "method": "hybrid1",
+      "base_frames": 40,
+      "base": "causal",
+      "tolerance": 0.0001,
+      "mean": 0.1485873236170512,
+      "ci95": [
+        0.07190337825951788,
+        0.2327112136447587
+      ],
+      "median": 9.520771560023178e-09,
+      "higher": {
+        "n": 10,
+        "seeds": [
+          801,
+          802,
+          803,
+          805,
+          810,
+          815,
+          816,
+          820,
+          821,
+          823
+        ],
+        "mean": 0.4231187626505067,
+        "median": 0.4387709727417086,
+        "physics_at_limit": 5,
+        "hybrid_at_limit": 2,
+        "physics_nonstationary": 5,
+        "hybrid_nonstationary": 2
+      },
+      "similar": {
+        "n": 15,
+        "seeds": [
+          804,
+          806,
+          807,
+          811,
+          812,
+          814,
+          817,
+          818,
+          819,
+          822,
+          824,
+          825,
+          826,
+          827,
+          828
+        ],
+        "mean": -4.726794191611816e-08,
+        "median": 2.0987297455477005e-09,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 2,
+        "hybrid_nonstationary": 2
+      },
+      "lower": {
+        "n": 3,
+        "seeds": [
+          808,
+          809,
+          813
+        ],
+        "mean": -0.023580618736168273,
+        "median": -0.014583311167225887,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 3,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 3
+      }
+    },
+    {
+      "frames": 64,
+      "method": "hybrid1",
+      "base_frames": 64,
+      "base": "causal",
+      "tolerance": 0.0001,
+      "mean": 0.1253763970451939,
+      "ci95": [
+        0.05226715299439281,
+        0.20988487263678043
+      ],
+      "median": 1.3322445702179664e-08,
+      "higher": {
+        "n": 9,
+        "seeds": [
+          801,
+          802,
+          805,
+          809,
+          810,
+          815,
+          816,
+          820,
+          823
+        ],
+        "mean": 0.3903390817330654,
+        "median": 0.3940249500256897,
+        "physics_at_limit": 4,
+        "hybrid_at_limit": 2,
+        "physics_nonstationary": 5,
+        "hybrid_nonstationary": 1
+      },
+      "similar": {
+        "n": 18,
+        "seeds": [
+          803,
+          804,
+          806,
+          807,
+          808,
+          811,
+          813,
+          814,
+          817,
+          818,
+          819,
+          821,
+          822,
+          824,
+          825,
+          826,
+          827,
+          828
+        ],
+        "mean": -4.832013727905526e-07,
+        "median": -2.0362401986773193e-08,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 0
+      },
+      "lower": {
+        "n": 1,
+        "seeds": [
+          812
+        ],
+        "mean": -0.002503920707449092,
+        "median": -0.002503920707449092,
+        "physics_at_limit": 0,
+        "hybrid_at_limit": 1,
+        "physics_nonstationary": 0,
+        "hybrid_nonstationary": 1
+      }
+    }
+  ]
+}

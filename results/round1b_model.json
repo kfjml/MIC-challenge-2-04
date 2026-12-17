@@ -1,0 +1,20 @@
+{
+  "original": "7146b8dd12f9180d564532e77fbaa46118356046890ed0912766f8ef863e64f4",
+  "inference": "672c4d61c44082665a242179ba62a84fc4b5203ab920447cc99be44dd7202bec",
+  "tensors": 250,
+  "bytes": 59097739,
+  "exact_matches": [
+    {
+      "seed": 801,
+      "frames": 64
+    },
+    {
+      "seed": 802,
+      "frames": 32
+    },
+    {
+      "seed": 803,
+      "frames": 40
+    }
+  ]
+}

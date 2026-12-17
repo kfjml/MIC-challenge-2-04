@@ -1,0 +1,75 @@
+{
+  "sha256": {
+    "SOURCES": "e13864ddeba09e4ec4b7af4cf6e239b670ddda8d755dd34fbab829a4b056ce26",
+    "EDMORE/vendor/talos-twin/tem_twin3/column_oracle/oracle.py": "1d7c6b7857506e9e3db04417564a0d1da7e3ccec1e213dd16bc4a9f64dc95a7c",
+    "EDMORE/vendor/talos-twin/tem_twin3/column_oracle/score.py": "2bd71aed54c4a199385b1817395cb343bc2a4b5f4a14800450fa7bde395c4abd",
+    "MLM3_Challenges/mlm3/column_oracle/oracle.py": "d69ab75eeca01fa591d4bb460e2a47fab272527d58e21234410b7b5a6f20ba75",
+    "MLM3_Challenges/mlm3/column_oracle/score.py": "2577066ca005fc2bece50cfd9b70ac8b4bd7d3bccbed67771352be7d42b18328",
+    "MLM3_Challenges/mlm3/edmore.py": "90515ce39a32969038e085071b80a2375f538c06385a078c5d1e1f24c6f3fdeb",
+    "EDMORE/vendor/emtwin/emtwin/RaySim.py": "5c3c3d89742ae75de76003a5cb4d1196ae09fded9ed72d515890a5f7141050b4",
+    "EDMORE/vendor/emtwin/emtwin/MicroscopeBuilder.py": "070383d4a80ab622f2e64d8e27aebe4c74ea2a421774e3f2aa18f07ef449fa3a",
+    "EDMORE/vendor/talos-twin/nexus/titan_3217_tem.yaml": "d133a37b4de8c2222f41891ae421b949ac6db11c688f0d1d4f7909083c81641c",
+    "em_agent/tools/neural_eyes.py": "1b28fae2c34499579a320bf4fbb2f99ae98c5ba2320990d926990a7aceb66cb0",
+    "em_agent/contracts.py": "c5760bb73b4eedfdfebba202c6f31f6e6c20c59988e2c729608b430985eee85e",
+    "experimental/neural_start.py": "d640f627852d987e8d13c646fad7b92e21f67c0b596bf6765f6da8018b9970b4",
+    "tools/frame_budget.py": "5a5649257ea2b2df20182fb8dbcba7476f4ea0960473d4ec39dc096f1e692b8c"
+  },
+  "scoring": {
+    "same_class": true,
+    "same_function": true,
+    "development_seeds": [
+      801,
+      828
+    ],
+    "n": 28,
+    "n_parameter_rows": 1456,
+    "seed801": [
+      0.8725055690704691,
+      0.8725055690704691
+    ],
+    "mean": [
+      0.908327240510559,
+      0.908327240510559
+    ],
+    "max_absolute_difference": {
+      "score": 0.0,
+      "accuracy": 0.0,
+      "interval": 0.0,
+      "coverage": 0.0,
+      "manual": 2.220446049250313e-16,
+      "archive": 0.0
+    }
+  },
+  "previous_checkpoint": {
+    "sha256": "0cfc5ffb8c59acbf4be5881fe09df1e290ada1157e0a9e72e749c47ab0484657",
+    "matches_round_1b": false,
+    "physical_level": "L3",
+    "tensors": 250,
+    "model_cfg": {
+      "d_obs": 256,
+      "d_model": 256,
+      "d_param": 20,
+      "d_ctx": 384
+    },
+    "metadata_only": true,
+    "forces_reweight_false": true,
+    "inference_inputs": [
+      "img64",
+      "patches16",
+      "patch_meta",
+      "lens_cmd",
+      "defl_cmd",
+      "specimen",
+      "pub_approach_dir",
+      "rel_log_curr",
+      "has_curr",
+      "frame_mask",
+      "known_mask",
+      "known_z",
+      "n_samples",
+      "n_steps"
+    ],
+    "has_loss": true
+  },
+  "active_inference_sha256": "672c4d61c44082665a242179ba62a84fc4b5203ab920447cc99be44dd7202bec"
+}

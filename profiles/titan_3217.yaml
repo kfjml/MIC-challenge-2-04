@@ -1,0 +1,62 @@
+# Public column and acquisition settings. The analytical model assumes the
+# Titan beam path, C1 tail and gun deflector geometry.
+name: titan_3217
+design_file: EDMORE/vendor/talos-twin/nexus/titan_3217_tem.yaml
+ht_kv: 300
+z_start_m: 0.450
+lenses:
+  - c1_lens
+  - c2_lens
+  - c3_lens
+  - mini_condenser
+  - objective_lens
+  - diffraction_lens
+  - intermediate_lens
+  - projector_lens_1
+  - projector_lens_2
+deflectors:
+  - gun_deflector
+  - beam_deflector_upper
+  - beam_deflector_lower
+  - image_deflector_upper
+  - image_deflector_lower
+apertures: [c2_aperture]
+focus_bounds: [0.15, 1.97]
+hysteresis_bounds: [0.0005, 0.005]
+
+camera: bm_ceta
+pixels: 4096
+pixel_m: 1.4e-5
+binnings: [1, 2, 4, 8, 16]
+max_electrons: 1000000
+
+grating_period_m: 4.63e-7
+grating_bar_fraction: 0.35
+crystal_d_m: 2.039e-10  # Au {200}
+crystal_scatter_fraction: 0.25
+
+# Public calibration scales. Relative scales multiply the nominal value.
+priors:
+  z_mm: 2.0
+  half_width_rel: 0.15
+  gain: 0.05
+  hysteresis: 0.002
+  deflector_gain_rel: 0.10
+  rotation_deg: 5.0
+
+# L3 measurement noise in relative units or detector pixels as indicated.
+noise:
+  curr_rel: 3.0e-5
+  curr_pair_rel: 5.0e-6
+  s1_c_floor_px: 0.04
+  s1_tilted_c_floor_px: 0.08
+  s1_gun_c_floor_px: 0.15
+  s1_r_floor: 0.0025
+  s2b_c_floor_px: 0.08
+  hyst_blank_diff_px: 0.02
+  bragg_rel_floor: 0.0005
+  bragg_px_floor: 0.18
+  grat_model_per: 0.0018
+  grat_px_floor: 0.06
+  grat_corr_power: 0.22
+  grat_diff_px: 0.05

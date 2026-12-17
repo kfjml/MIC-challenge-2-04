@@ -1,0 +1,10 @@
+__pycache__/
+*.pt
+!/round1b.pt
+runs/
+*.mp4
+!/MIC-challenge-2-04_Video.mp4
+.venv/
+
+# Local high-resolution export of the spot diagnostic
+/figures/spot_fit.pdf

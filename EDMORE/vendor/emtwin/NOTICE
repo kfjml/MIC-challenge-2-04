@@ -1,0 +1,31 @@
+emtwin - modular digital twins of electron microscopes
+Copyright 2026 Christoph T. Koch
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use these files except in compliance
+with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on
+an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+
+Authorship
+----------
+emtwin was written by Christoph T. Koch with the support of Claude, Anthropic's AI model.
+
+Licence history
+---------------
+emtwin was first published under GPL-3.0 in ManishKumarDhillon/tem-alignment-twin (folder emtwin_koch). The
+copyright holder has relicensed it under Apache-2.0 for EDMORE.
+
+Contributions by others
+-----------------------
+Hüseyin Çelik contributed to emtwin in commit 70dcc14 of tem-alignment-twin ("Add modular Titan TEM optics"): in
+TwinSim.py and WaveSim.py, the declared imaging mode, an explicit energy spread of the coherence modes and a
+per-energy phase correction of the wave (about 70 lines). He contributed them under GPL-3.0 and has since also
+licensed his original contributions to TwinSim.py and WaveSim.py under the Apache License, Version 2.0 (email to
+Christoph Koch, 5 December 2026). All of emtwin, and vendor/talos-twin/tem_twin3/fullsim.py, which uses it, are
+therefore distributed under Apache-2.0, like the rest of EDMORE.
+
+Physics references (cited, no code copied)
+------------------------------------------
+The field expansions (third-order Laplace series of Glaser-bell and tanh-step axial fields) and the relativistic
+trajectory equations are the published ones (e.g. D. Landers et al., Ultramicroscopy 250 (2023) 113738). emtwin
+implements them with its own code (closed-form numba kernels).

@@ -1,0 +1,451 @@
+{
+  "level": "L3",
+  "seed": 805,
+  "z_scale": 1.0,
+  "l3_cases": 28,
+  "submission_sha256": "5f1f90dddb564df314b35f0bb3a1dd55bc63c37b637307037dc2077b34fb31df",
+  "shots": [
+    {
+      "frame": "frame_000058",
+      "sha256": "0690962da0251a0b6e2aee60aac52836086c5b48af231ef3e6056167077d0777",
+      "lens": "mini_condenser",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        0.0013143959168419044,
+        0.0001358164311183612
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        0.0013123222920990805,
+        0.00013652727403017852
+      ]
+    },
+    {
+      "frame": "frame_000059",
+      "sha256": "ff045a24ee9d4a8a237e41c65987c3097d931ad1776464cb85cd70ac8a38cf78",
+      "lens": "mini_condenser",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        0.0012652356565689082,
+        0.00019588435115732545
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        0.001263618895245746,
+        0.00019653541552150716
+      ]
+    },
+    {
+      "frame": "frame_000060",
+      "sha256": "c21f1374e86234e1ed05953b017df9ea33557e6eb3d36b6b879fa2ce09cc6548",
+      "lens": "objective_lens",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        0.0030415423756581295,
+        -0.0028151938040276393
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        0.003055309402224384,
+        -0.002807660719332459
+      ]
+    },
+    {
+      "frame": "frame_000061",
+      "sha256": "bb942ff8e0474915e482e924f1782ac48b1d7df18683400a9c84ceb93e4a2920",
+      "lens": "objective_lens",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        0.0015015662043159534,
+        0.0028617170130135804
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        0.0014820825735928397,
+        0.002862652290471486
+      ]
+    },
+    {
+      "frame": "frame_000062",
+      "sha256": "ebe2b0c66b449e65c8821e93293b2df727ecf7774b1a896d41605a9cb4913b62",
+      "lens": "diffraction_lens",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        -0.001985225215082213,
+        -0.0017069182599129219
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.001985676589943965,
+        -0.0017075961746572908
+      ]
+    },
+    {
+      "frame": "frame_000063",
+      "sha256": "593d45facaa0aa0858ad5fb96229d79833a6f6daac38008b723a4f34cb662c8f",
+      "lens": "diffraction_lens",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        -0.003379865953502742,
+        -0.00962305603614737
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.003380543459142536,
+        -0.009621506967585397
+      ]
+    },
+    {
+      "frame": "frame_000064",
+      "sha256": "b2582009de57d5984803832beeefdfd60563854fbaf726f08072cba7ad9277ce",
+      "lens": "intermediate_lens",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        -0.0016877664302524518,
+        -0.0012079138242074234
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.0016857225503011846,
+        -0.0012089086031251027
+      ]
+    },
+    {
+      "frame": "frame_000065",
+      "sha256": "118086c8b60552c3e202780740070b11d2baad3d236de4aa9556ad84d5eb6382",
+      "lens": "intermediate_lens",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        -0.004181437391753224,
+        -0.007758457327653443
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.004182008204350922,
+        -0.007757220832575729
+      ]
+    },
+    {
+      "frame": "frame_000066",
+      "sha256": "3529e217637e586e8e2c6fce73f81c3243dd841db0fb705e8ec364668e57cde6",
+      "lens": "projector_lens_1",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        -0.0019956876606063725,
+        -0.0018504666179956326
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.0020008936000320346,
+        -0.001855403478856937
+      ]
+    },
+    {
+      "frame": "frame_000067",
+      "sha256": "937ba4cf7b8ed793dfda547db3bc49e8019b916ed24e13de0fd32cbeda616652",
+      "lens": "projector_lens_1",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        -0.002770781990460395,
+        -0.010007741093583265
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.0027878056805010986,
+        -0.010030723713141369
+      ]
+    },
+    {
+      "frame": "frame_000068",
+      "sha256": "44014a01a76dc01ad263663291be539963d988fdc6a3f864bba285ec140ea663",
+      "lens": "projector_lens_2",
+      "excitation": 0.45,
+      "measured_xy_m": [
+        5.3367573027300366e-05,
+        1.937529580627649e-05
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        5.6924221310725645e-05,
+        2.1510897706939877e-05
+      ]
+    },
+    {
+      "frame": "frame_000069",
+      "sha256": "cb920287425ef3fca00aebca3982b2bd636d865d5ad349cf8bac13215e526766",
+      "lens": "projector_lens_2",
+      "excitation": 0.8,
+      "measured_xy_m": [
+        -0.002101354752213429,
+        -0.0015824778946792397
+      ],
+      "pixel_m": 5.6e-05,
+      "predicted_xy_m": [
+        -0.0020881614229286364,
+        -0.0015753155730994259
+      ]
+    }
+  ],
+  "parameters": {
+    "c1_lens.z_mm": {
+      "error_prior": 0.4877607318149444,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c1_lens.half_width_mm": {
+      "error_prior": 0.013880033283822554,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c1_lens.gain": {
+      "error_prior": -0.04042467457900045,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c1_lens.hysteresis": {
+      "error_prior": -6.173556996559929e-07,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "c2_lens.z_mm": {
+      "error_prior": 0.5677914538538857,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c2_lens.half_width_mm": {
+      "error_prior": 0.007786425307802307,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c2_lens.gain": {
+      "error_prior": -0.02755097985639665,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c2_lens.hysteresis": {
+      "error_prior": 2.1896772884472115e-06,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "c3_lens.z_mm": {
+      "error_prior": 0.6484216834509198,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c3_lens.half_width_mm": {
+      "error_prior": 0.010109959013360204,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "c3_lens.gain": {
+      "error_prior": -0.02409479821802618,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "c3_lens.hysteresis": {
+      "error_prior": -0.016958714401839412,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "mini_condenser.z_mm": {
+      "error_prior": -0.10434209654886217,
+      "covered": true,
+      "identifiability": "coarse"
+    },
+    "mini_condenser.half_width_mm": {
+      "error_prior": -0.14517220474558692,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "mini_condenser.gain": {
+      "error_prior": 0.34134069747611795,
+      "covered": false,
+      "identifiability": "coarse"
+    },
+    "mini_condenser.hysteresis": {
+      "error_prior": -0.024786176396372067,
+      "covered": true,
+      "identifiability": "coarse"
+    },
+    "objective_lens.z_mm": {
+      "error_prior": -0.0030350700909025363,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "objective_lens.half_width_mm": {
+      "error_prior": -0.05644959647420844,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "objective_lens.gain": {
+      "error_prior": 0.2392989026752934,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "objective_lens.hysteresis": {
+      "error_prior": -0.776683048560226,
+      "covered": true,
+      "identifiability": "not"
+    },
+    "diffraction_lens.z_mm": {
+      "error_prior": -0.7400394864109785,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "diffraction_lens.half_width_mm": {
+      "error_prior": -0.04312828231673057,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "diffraction_lens.gain": {
+      "error_prior": 0.1486344167853737,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "diffraction_lens.hysteresis": {
+      "error_prior": -0.01624672224461105,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "intermediate_lens.z_mm": {
+      "error_prior": -0.9510278462161068,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "intermediate_lens.half_width_mm": {
+      "error_prior": -0.016032180143535395,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "intermediate_lens.gain": {
+      "error_prior": 0.052974480463909845,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "intermediate_lens.hysteresis": {
+      "error_prior": 0.10396465223838983,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_1.z_mm": {
+      "error_prior": -0.9909211582746593,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_1.half_width_mm": {
+      "error_prior": -0.04244209561877336,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_1.gain": {
+      "error_prior": 0.08606262504341489,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_1.hysteresis": {
+      "error_prior": 0.0724325090008703,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_2.z_mm": {
+      "error_prior": -1.0390897561080692,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_2.half_width_mm": {
+      "error_prior": 0.04132987891299914,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_2.gain": {
+      "error_prior": -0.11128325581890586,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "projector_lens_2.hysteresis": {
+      "error_prior": 0.021774158186952046,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "gun_deflector.z_mm": {
+      "error_prior": 0.18804770875792087,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "gun_deflector.gain_mT_per_unit": {
+      "error_prior": 0.006034478090856387,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "gun_deflector.rotation_deg": {
+      "error_prior": 0.0002598175016091275,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "beam_deflector_upper.z_mm": {
+      "error_prior": 0.33984816251251004,
+      "covered": false,
+      "identifiability": "coarse"
+    },
+    "beam_deflector_upper.gain_mT_per_unit": {
+      "error_prior": -0.004201468662559659,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "beam_deflector_upper.rotation_deg": {
+      "error_prior": 0.008364788076904262,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "beam_deflector_lower.z_mm": {
+      "error_prior": 0.3041529134171128,
+      "covered": false,
+      "identifiability": "coarse"
+    },
+    "beam_deflector_lower.gain_mT_per_unit": {
+      "error_prior": 0.0008014539216283366,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "beam_deflector_lower.rotation_deg": {
+      "error_prior": 0.00613901505979495,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "image_deflector_upper.z_mm": {
+      "error_prior": -0.27379945166063635,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "image_deflector_upper.gain_mT_per_unit": {
+      "error_prior": -0.006524322907948409,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "image_deflector_upper.rotation_deg": {
+      "error_prior": -0.002262750827086002,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "image_deflector_lower.z_mm": {
+      "error_prior": -0.46051974493087755,
+      "covered": false,
+      "identifiability": "well"
+    },
+    "image_deflector_lower.gain_mT_per_unit": {
+      "error_prior": -0.013431645323994098,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "image_deflector_lower.rotation_deg": {
+      "error_prior": -0.002275570160121232,
+      "covered": true,
+      "identifiability": "well"
+    },
+    "c2_aperture.z_mm": {
+      "error_prior": 0.581141759171885,
+      "covered": false,
+      "identifiability": "well"
+    }
+  }
+}
